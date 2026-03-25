@@ -37,13 +37,11 @@ android {
 }
 
 dependencies {
-    // Firebase BOM - এটি সব Firebase লাইব্রেরির ভার্সন কন্ট্রোল করে
+    // Firebase BOM
     implementation(platform("com.google.firebase:firebase-bom:33.12.0"))
 
-    // Firebase Analytics
+    // Firebase
     implementation("com.google.firebase:firebase-analytics")
-
-    // Firebase Auth - BOM এর কারণে আলাদা ভার্সন দেওয়ার প্রয়োজন নেই
     implementation("com.google.firebase:firebase-auth")
 
     // AndroidX Core
@@ -55,6 +53,9 @@ dependencies {
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
+
+    // Material Icons Extended - এই লাইনটি গুরুত্বপূর্ণ
+    implementation("androidx.compose.material:material-icons-extended:1.6.0")
 
     // Navigation
     implementation("androidx.navigation:navigation-compose:2.8.9")
